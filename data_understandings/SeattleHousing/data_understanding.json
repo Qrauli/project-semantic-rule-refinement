@@ -1,0 +1,228 @@
+{
+    "detailed_description": {
+        "overview": "The dataset comprises information regarding real estate properties, including their characteristics, location, and transaction details. Each row represents a single property and its associated attributes, such as identification number, transaction date, price, physical dimensions, and geographical coordinates. The dataset allows analysis of property valuation trends, spatial distribution, and property characteristics.",
+        "domain_knowledge": "This dataset is relevant to real estate analytics, where understanding property prices, dimensions, and other features is crucial. Analysts can use this dataset to predict housing prices, analyze market trends, and assess the impact of property features on valuation. It also supports geographical analysis given the latitude and longitude attributes, enabling location-specific insights."
+    },
+    "column_meanings": {
+        "id": "The 'id' column serves as a unique identifier for each property entry in the dataset, ensuring that each record can be distinctly referenced.",
+        "date": "The 'date' column represents the transaction date when a particular property was sold, which is crucial for understanding temporal trends in property sales.",
+        "price": "The 'price' column represents the monetary value at which each property was sold in this dataset. It is a continuous numeric variable that can be used for various real estate analyses, such as valuation modeling and trend analysis.",
+        "bedrooms": "The 'bedrooms' column represents the number of bedrooms in a property. It provides information about the capacity and type of residential property.",
+        "bathrooms": "The 'bathrooms' column represents the total number of bathrooms in a property, including full and partial bathrooms, typically measured as a float to reflect fractional bathrooms.",
+        "sqft_living": "The 'sqft_living' column represents the total interior living space area of the property in square feet.",
+        "sqft_lot": "The column 'sqft_lot' represents the total area of the lot associated with a property, measured in square feet. This provides information about the size of the land on which the property is located.",
+        "floors": "The 'floors' column represents the number of levels or stories in the property.",
+        "waterfront": "The 'waterfront' column indicates whether a property is located directly adjacent to a body of water, such as a lake, river, or ocean. A value of '1' signifies that the property has waterfront access, while a value of '0' indicates the absence of such access.",
+        "view": "The 'view' column quantifies the quality of the view from the property, with a scale ranging from 0 (no view) to higher values indicating a better view.",
+        "condition": "The 'condition' column represents the state of repair or quality of maintenance of the property. Values range from 1 (Poor) to 5 (Excellent), indicating an ordinal scale of condition.",
+        "grade": "The 'grade' column represents the quality rating of the property, which is likely determined by construction and design standards as assessed by a relevant authority. This rating helps in evaluating the overall quality of the property.",
+        "sqft_above": "The 'sqft_above' column represents the square footage of a property's above-ground living space. This measurement excludes any basement area but includes all floors above ground level.",
+        "sqft_basement": "The 'sqft_basement' column represents the area of the basement in square feet for each property listed in the dataset. This provides valuable insights into the size of the basement space, which could influence property valuation and usage.",
+        "yr_built": "The 'yr_built' column represents the year in which the property was originally constructed. It provides insight into the age of the property, which can influence its valuation and structural characteristics.",
+        "yr_renovated": "The 'yr_renovated' column represents the year in which the property underwent its most recent renovation, or 0 if the property has never been renovated.",
+        "zipcode": "The 'zipcode' column represents the postal code of the area where the property is located. This attribute is used to identify the geographical region of the property, which can influence property valuation and market analysis.",
+        "lat": "The 'lat' column represents the latitude coordinate of the property, which is a geographical measure that indicates the location of the property in terms of its north-south position on the Earth's surface.",
+        "long": "The 'long' column represents the longitudinal coordinate of a property, specifying its east-west positioning on the Earth's surface in decimal degrees.",
+        "sqft_living15": "The 'sqft_living15' column represents the average square footage of interior living space for the 15 nearest properties to the given property.",
+        "sqft_lot15": "The 'sqft_lot15' column in the dataset represents the lot size in square feet of the property within the 15 nearest neighbors. This attribute provides context about the surrounding area and can influence property valuation."
+    },
+    "syntactic_columns": [
+        "id",
+        "date",
+        "yr_built",
+        "yr_renovated",
+        "zipcode",
+        "lat"
+    ],
+    "categorical_columns": {
+        "bedrooms": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            33
+        ],
+        "waterfront": [
+            0,
+            1
+        ],
+        "view": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ],
+        "condition": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "grade": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+        ],
+        "zipcode": [
+            98177,
+            98178,
+            98052,
+            98053,
+            98055,
+            98056,
+            98058,
+            98059,
+            98188,
+            98065,
+            98198,
+            98070,
+            98199,
+            98072,
+            98074,
+            98075,
+            98077,
+            98092,
+            98102,
+            98103,
+            98105,
+            98106,
+            98107,
+            98108,
+            98109,
+            98112,
+            98115,
+            98116,
+            98117,
+            98118,
+            98119,
+            98122,
+            98039,
+            98125,
+            98126,
+            98001,
+            98002,
+            98003,
+            98004,
+            98133,
+            98005,
+            98007,
+            98136,
+            98008,
+            98010,
+            98168,
+            98006,
+            98011,
+            98014,
+            98144,
+            98146,
+            98019,
+            98148,
+            98022,
+            98023,
+            98024,
+            98027,
+            98028,
+            98029,
+            98030,
+            98155,
+            98032,
+            98033,
+            98034,
+            98031,
+            98038,
+            98166,
+            98040,
+            98042,
+            98045
+        ]
+    },
+    "special_values": {
+        "waterfront": null,
+        "sqft_living": null,
+        "id": null,
+        "yr_renovated": [
+            "0"
+        ],
+        "sqft_lot": [
+            "None"
+        ],
+        "floors": null,
+        "bathrooms": null,
+        "date": null,
+        "yr_built": null,
+        "sqft_above": [
+            "None"
+        ],
+        "price": [
+            "None"
+        ],
+        "bedrooms": null,
+        "grade": null,
+        "sqft_basement": [
+            "0"
+        ],
+        "condition": null,
+        "view": [
+            "0"
+        ],
+        "long": null,
+        "zipcode": null,
+        "sqft_lot15": null,
+        "sqft_living15": [
+            "None"
+        ],
+        "lat": null
+    },
+    "column_groups": [
+        [
+            "date",
+            "price"
+        ],
+        [
+            "sqft_living",
+            "sqft_lot",
+            "sqft_above",
+            "sqft_basement",
+            "sqft_living15",
+            "sqft_lot15"
+        ],
+        [
+            "bedrooms",
+            "bathrooms",
+            "floors",
+            "waterfront",
+            "view",
+            "condition",
+            "grade"
+        ],
+        [
+            "yr_built",
+            "yr_renovated"
+        ],
+        [
+            "zipcode",
+            "lat",
+            "long"
+        ]
+    ],
+    "referencing_column_pairs": null
+}

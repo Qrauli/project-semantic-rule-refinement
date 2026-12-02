@@ -1,0 +1,197 @@
+{
+    "detailed_description": {
+        "overview": "The dataset provided contains information about user sessions on a media streaming platform. It includes attributes that detail user demographics, session characteristics, content type, bandwidth requirements, and revenue metrics. The purpose of the dataset is to analyze user behavior, session performance, and revenue generation aspects to gain insights into platform usage and optimize content delivery and monetization strategies. The schema is structured with 28 attributes, representing various facets of user sessions, including identifiers like user_id and session_id, categorical attributes such as region and content_type, numerical metrics like watch_time_mins and ad_revenue, and temporal data like session_start_timestamp. The dataset is comprehensive in scope, allowing detailed analysis across technical, financial, and user experience dimensions.",
+        "domain_knowledge": "This dataset pertains to the domain of media streaming services, which utilize data analytics to enhance user experience and operational efficiency. Attributes such as watch_time_mins and buffering_mins reflect user engagement and technical performance, while revenue-related fields like ad_revenue and total_session_revenue provide insights into monetization strategies. Understanding the interplay between technical parameters (e.g., bandwidth and resolution requirements) and user behavior is crucial for optimizing content delivery and enhancing user satisfaction. Additionally, demographic information like region and device_category enables targeted marketing and content recommendations, aligning with industry practices of personalization and user-centric design."
+    },
+    "column_meanings": {
+        "user_id": "The 'user_id' column serves as a unique identifier for each user in the dataset, enabling differentiation and tracking of individual users' session-related data.",
+        "region": "The 'region' column represents the geographical area or continent where the user is located.",
+        "device_category": "The 'device_category' column indicates the type of device used by the user during their session on the media streaming platform (e.g., Console, Smart TV, Mobile, Desktop, Tablet). This information helps in analyzing user preferences and optimizing content delivery for different device categories.",
+        "content_type": "The 'content_type' column denotes the type of media content accessed during user sessions on the platform, categorized into distinct formats such as 'Live Sport', 'Movie', 'Documentary', and 'Series'. This information helps in understanding content preferences and engagement trends.",
+        "payment_status": "The 'payment_status' column indicates the current status of the payment associated with a user session, reflecting the financial transaction condition such as 'Failed', 'Pending', or 'Cleared'.",
+        "session_type": "The 'session_type' column identifies the nature or mode of user session interaction with the platform, categorized as either 'Continuous' for real-time streaming sessions or 'Aggregate_Batched' for sessions consisting of pre-downloaded or batch-processed content.",
+        "is_offline_download": "The column 'is_offline_download' indicates whether a session involved downloading content for offline usage. This is represented as a boolean value, 'True' meaning the session involved offline downloading and 'False' meaning it did not.",
+        "is_p2p_streaming": "The 'is_p2p_streaming' column indicates whether the current session utilizes peer-to-peer (P2P) streaming technology, which allows data to be exchanged directly between users' devices to optimize bandwidth usage and reduce reliance on centralized servers.",
+        "billing_cycle_id": "The 'billing_cycle_id' column represents the identifier for the billing cycle associated with each session or user. This identifier is formatted as 'YYYY-MM', indicating the year and month of the billing cycle, which is crucial for financial and subscription tracking.",
+        "ip_address": "The 'ip_address' column represents the IP address of the user's device during their session on the platform. This data is used for identifying user devices, monitoring traffic sources, and potentially analyzing geographical or network-related trends.",
+        "isp_name": "The 'isp_name' column represents the names of Internet Service Providers (ISPs) associated with users' connections during their sessions on the media streaming platform. It provides insights into the network providers utilized by users, which can be useful for analyzing regional network performance, user demographics, and optimizing content delivery.",
+        "subscription_tier": "The 'subscription_tier' column represents the level of subscription a user has chosen within the media streaming platform. It categorizes users into distinct groups based on the features and services they have access to, such as 'Basic', 'Standard', 'Premium', and 'Free'. This column is crucial for analyzing user engagement and revenue generation patterns.",
+        "watch_time_mins": "The column 'watch_time_mins' represents the total duration, measured in minutes, that a user has actively watched content during a session on the media streaming platform. This numeric value provides insights into user engagement and content consumption patterns.",
+        "buffering_mins": "The 'buffering_mins' column likely represents the total time, measured in minutes, that a user's media playback session experienced buffering due to network or device constraints. Buffering time is a critical metric for assessing user experience and network performance.",
+        "base_fee": "The 'base_fee' column represents the standard monetary charge for accessing content or services on the streaming platform, excluding any additional fees or discounts.",
+        "ad_revenue": "The 'ad_revenue' column represents the monetary revenue generated from advertisements watched or served during a user's session on the media streaming platform.",
+        "premium_fee": "The 'premium_fee' column represents the monetary fee charged to users for accessing premium-tier content or services within the media streaming platform. It reflects the subscription cost associated with premium features, likely varying based on subscription plans or promotions.",
+        "total_session_revenue": "The 'total_session_revenue' column represents the total monetary revenue generated during a user's session on the platform, combining various revenue streams such as base fees, premium content fees, and ad-based revenue.",
+        "ad_watch_time_mins": "The 'ad_watch_time_mins' column captures the total duration, in minutes, that a user spent watching advertisements during a given session. This metric is useful for analyzing user engagement with advertisements and determining the effectiveness of ad placements.",
+        "session_id": "The 'session_id' column uniquely identifies each session initiated by a user within the media streaming platform. It serves as a primary key for session-level data and is crucial for tracking session-specific metrics and behaviors.",
+        "max_allowed_resolution": "The column 'max_allowed_resolution' specifies the highest resolution at which content can be streamed or displayed during a session. This is determined by factors such as user subscription tier, device capability, and available bandwidth.",
+        "required_bandwidth_mbps": "The 'required_bandwidth_mbps' column represents the minimum bandwidth, measured in megabits per second (Mbps), necessary to stream content at the specified quality level during a session. It is used to ensure proper streaming performance.",
+        "current_bandwidth_mbps": "The 'current_bandwidth_mbps' column represents the current bandwidth available for data transmission during a user's session, measured in megabits per second (Mbps). This metric is crucial for assessing the quality of the streaming service provided to the user.",
+        "playback_resolution": "The column 'playback_resolution' represents the resolution quality of video playback during user sessions on the streaming platform, such as 4K, 1080p, 720p, and 480p.",
+        "max_potential_ad_revenue": "The 'max_potential_ad_revenue' column represents the maximum estimated revenue that could be generated from advertisements during a user's media streaming session, calculated based on factors like session duration, content type, and user profile.",
+        "session_start_timestamp": "The 'session_start_timestamp' column represents the exact date and time when a user session began on the media streaming platform. It is used for chronological analysis and session tracking.",
+        "downloaded_mb": "The 'downloaded_mb' column represents the amount of data, in megabytes, downloaded by users during their respective sessions on the media streaming platform. It is a numerical metric that provides insights into user activity and data consumption patterns.",
+        "uploaded_mb": "The 'uploaded_mb' column represents the amount of data uploaded by the user during a particular session, measured in megabytes (MB). This metric is quantified and likely used for analyzing user behavior, bandwidth utilization, and session characteristics."
+    },
+    "syntactic_columns": [
+        "user_id",
+        "billing_cycle_id",
+        "ip_address",
+        "session_id",
+        "max_allowed_resolution",
+        "playback_resolution",
+        "session_start_timestamp"
+    ],
+    "categorical_columns": {
+        "region": [
+            "Europe",
+            "South America",
+            "North America",
+            "Asia",
+            "Africa"
+        ],
+        "device_category": [
+            "Console",
+            "Desktop",
+            "Tablet",
+            "Mobile",
+            "Smart TV"
+        ],
+        "content_type": [
+            "Live Sport",
+            "Series",
+            "Documentary",
+            "Movie"
+        ],
+        "payment_status": [
+            "Failed",
+            "Pending",
+            "Cleared"
+        ],
+        "session_type": [
+            "Continuous",
+            "Aggregate_Batched"
+        ],
+        "is_offline_download": [
+            false,
+            true
+        ],
+        "is_p2p_streaming": [
+            false,
+            true
+        ],
+        "billing_cycle_id": [
+            "2023-11",
+            "2023-10",
+            "2024-01",
+            "2023-12"
+        ],
+        "subscription_tier": [
+            "Standard",
+            "Premium",
+            "Basic",
+            "Free"
+        ],
+        "premium_fee": [
+            0.0,
+            9.99,
+            4.99
+        ],
+        "max_allowed_resolution": [
+            "1080p",
+            "4K",
+            "480p",
+            "720p"
+        ],
+        "playback_resolution": [
+            "1080p",
+            "4K",
+            "480p",
+            "720p"
+        ]
+    },
+    "special_values": {
+        "payment_status": null,
+        "session_type": null,
+        "content_type": null,
+        "base_fee": null,
+        "ad_revenue": null,
+        "is_offline_download": null,
+        "device_category": null,
+        "region": null,
+        "ip_address": null,
+        "billing_cycle_id": null,
+        "is_p2p_streaming": null,
+        "isp_name": [
+            "None"
+        ],
+        "subscription_tier": null,
+        "watch_time_mins": null,
+        "buffering_mins": null,
+        "user_id": null,
+        "premium_fee": null,
+        "total_session_revenue": null,
+        "playback_resolution": null,
+        "current_bandwidth_mbps": [
+            "None"
+        ],
+        "session_id": [
+            "NULL"
+        ],
+        "downloaded_mb": [
+            "None"
+        ],
+        "required_bandwidth_mbps": null,
+        "session_start_timestamp": [
+            "None"
+        ],
+        "max_allowed_resolution": null,
+        "max_potential_ad_revenue": [
+            "None"
+        ],
+        "ad_watch_time_mins": null,
+        "uploaded_mb": null
+    },
+    "column_groups": [
+        [
+            "user_id",
+            "session_id"
+        ],
+        [
+            "payment_status",
+            "billing_cycle_id"
+        ],
+        [
+            "session_type",
+            "is_offline_download",
+            "is_p2p_streaming"
+        ],
+        [
+            "ip_address",
+            "isp_name"
+        ],
+        [
+            "watch_time_mins",
+            "buffering_mins",
+            "ad_watch_time_mins"
+        ],
+        [
+            "base_fee",
+            "ad_revenue",
+            "premium_fee",
+            "total_session_revenue",
+            "max_potential_ad_revenue"
+        ],
+        [
+            "max_allowed_resolution",
+            "required_bandwidth_mbps",
+            "current_bandwidth_mbps",
+            "playback_resolution"
+        ],
+        [
+            "downloaded_mb",
+            "uploaded_mb"
+        ]
+    ],
+    "referencing_column_pairs": null
+}

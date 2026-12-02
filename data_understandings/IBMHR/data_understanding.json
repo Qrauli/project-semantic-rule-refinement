@@ -1,0 +1,258 @@
+{
+    "detailed_description": {
+        "overview": "The dataset provided contains information about employees within an organization, capturing various personal and professional attributes. The purpose of the dataset seems to be analyzing employee characteristics and behaviors, including attrition trends. It includes demographic information, job roles, salaries, satisfaction levels, and work-life balance metrics. The dataset structure consists of 35 attributes with mixed data types, including categorical, numerical, and binary variables, and each record represents an individual employee.",
+        "domain_knowledge": "The dataset represents typical data collected within human resources departments for workforce analysis. Attributes such as 'Attrition', 'JobSatisfaction', and 'WorkLifeBalance' are crucial for understanding employee retention and overall workplace environment. This data can be used for predictive modeling to anticipate attrition risks or identify factors influencing satisfaction and productivity. Categorical variables like 'Department', 'JobRole', and 'EducationField' provide insight into the distribution of employees across different organizational areas, aiding in resource allocation and policy-making."
+    },
+    "column_meanings": {
+        "Age": "The 'Age' column represents the age of each employee in years, providing demographic information essential for understanding workforce characteristics and analyzing trends such as attrition or satisfaction across different age groups.",
+        "Attrition": "The 'Attrition' column signifies whether an employee has left the organization ('Yes') or remains employed ('No'). It is a key variable used to analyze employee turnover and retention patterns.",
+        "BusinessTravel": "The 'BusinessTravel' column in the dataset indicates the frequency of business travel requirements for employees. It categorizes employees based on their travel patterns for work, which could impact their work-life balance and job satisfaction.",
+        "DailyRate": "The 'DailyRate' column in this dataset represents the daily wage rate for employees, measured in numeric units. It serves as a quantitative indicator of daily compensation and can be analyzed to understand compensation patterns across different roles and departments.",
+        "Department": "The 'Department' column represents the organizational division or area within the company where an employee works. It provides insight into the distribution of employees across various functional units, such as 'Research & Development', 'Human Resources', and 'Sales'.",
+        "DistanceFromHome": "The 'DistanceFromHome' column represents the distance, likely in miles or kilometers, between the employee's residence and their workplace. This metric is relevant for understanding commute patterns and potential impacts on employee satisfaction and attrition.",
+        "Education": "The 'Education' column represents the highest level of formal education achieved by an employee, encoded as ordinal values where higher numbers correspond to higher educational levels.",
+        "EducationField": "The 'EducationField' column represents the area of academic study or specialization in which an employee has received their education. Examples include 'Marketing', 'Life Sciences', 'Medical', and others.",
+        "EmployeeCount": "The 'EmployeeCount' column likely indicates a fixed or default count value assigned for each employee, possibly for internal data structure purposes. Given all values are identical (1), it does not provide unique or varied information across records.",
+        "EmployeeNumber": "The column 'EmployeeNumber' represents a distinct identifier uniquely assigned to each employee within the dataset. It serves the purpose of differentiating records and is not inherently associated with any descriptive attribute of the employee.",
+        "EnvironmentSatisfaction": "The 'EnvironmentSatisfaction' column represents the employee's satisfaction level with their work environment, likely using a scale where each numerical value corresponds to a qualitative level of satisfaction.",
+        "Gender": "The 'Gender' column represents the gender identification of employees, categorized as either 'Male' or 'Female'. This information is often used in workforce demographic analysis and diversity metrics.",
+        "HourlyRate": "The 'HourlyRate' column represents the hourly compensation received by each employee for their work. It is expressed as a numerical value, indicating the monetary amount earned per hour.",
+        "JobInvolvement": "The 'JobInvolvement' column represents the level of engagement and commitment an employee demonstrates towards their job role, measured on a scale ranging from 1 to 4, where 1 indicates low involvement and 4 indicates high involvement.",
+        "JobLevel": "The 'JobLevel' column represents the hierarchical level of an employee within the organizational structure, with higher values indicating higher levels of responsibility and rank.",
+        "JobRole": "The 'JobRole' column represents the specific role or position within the organization that an employee holds, such as 'Laboratory Technician' or 'Sales Executive'. This classification helps identify the distribution of roles within the workforce and analyze trends or characteristics associated with each job role.",
+        "JobSatisfaction": "The 'JobSatisfaction' column represents the level of satisfaction employees report regarding their jobs within the organization. It is likely measured using a scale, where numerical values correspond to predefined categories such as 'Very Dissatisfied', 'Dissatisfied', 'Satisfied', and 'Very Satisfied'. This data can be used to analyze trends and factors influencing job satisfaction among employees.",
+        "MaritalStatus": "The 'MaritalStatus' column denotes the marital status of employees, categorizing them into three possible groups: Divorced, Married, and Single. This information can be utilized for demographic analysis or understanding workforce diversity.",
+        "MonthlyIncome": "The 'MonthlyIncome' column represents the monetary compensation received by employees on a monthly basis as part of their earnings, typically indicative of their salary or wage.",
+        "MonthlyRate": "The 'MonthlyRate' column represents the monthly rate of compensation or billing associated with an employee, typically expressed in monetary units. This value provides insights into monthly salary or expenses related to the individual.",
+        "NumCompaniesWorked": "The 'NumCompaniesWorked' column represents the number of companies an employee has worked for prior to their current employment. This metric provides insights into an employee's career trajectory and experience within different organizations.",
+        "Over18": "The 'Over18' column indicates whether employees are above the legal age of 18, which is typically a requirement for employment.",
+        "OverTime": "The 'OverTime' column indicates whether an employee has worked overtime during their employment. This information is used to assess workload and extra hours contributed beyond standard working hours.",
+        "PercentSalaryHike": "The 'PercentSalaryHike' column represents the percentage increase in an employee's salary compared to their previous salary, often tied to performance evaluations or company-wide adjustments.",
+        "PerformanceRating": "The 'PerformanceRating' column reflects the assessment of employees' performance levels, typically based on their achievements against set goals and overall contribution to their roles.",
+        "RelationshipSatisfaction": "The 'RelationshipSatisfaction' column represents the degree of satisfaction an employee feels regarding their relationships within the workplace, typically with colleagues or supervisors. It is likely measured on an ordinal scale.",
+        "StandardHours": "The 'StandardHours' column represents the standard number of working hours assigned to employees, which is a fixed value for all records.",
+        "StockOptionLevel": "The 'StockOptionLevel' column represents the level or tier of stock options granted to an employee, which can be a part of their compensation and benefits package.",
+        "TotalWorkingYears": "The 'TotalWorkingYears' column represents the total number of years an employee has worked across all jobs, reflecting their overall professional experience.",
+        "TrainingTimesLastYear": "The 'TrainingTimesLastYear' column indicates the number of training sessions an employee attended in the past year. This metric reflects the extent of professional development opportunities availed or offered to employees.",
+        "WorkLifeBalance": "The 'WorkLifeBalance' column represents a metric indicating the balance between work duties and personal life for employees. It is likely an ordinal categorical variable with values indicating levels of satisfaction or adequacy of work-life balance, such as 1 for Poor, 2 for Fair, 3 for Good, and 4 for Excellent.",
+        "YearsAtCompany": "The 'YearsAtCompany' column represents the number of years an employee has been employed at the company. It indicates tenure and can provide insights into employee loyalty and experience.",
+        "YearsInCurrentRole": "The 'YearsInCurrentRole' column represents the number of years an employee has been in their current job role within the organization, reflecting their tenure in a specific position.",
+        "YearsSinceLastPromotion": "The 'YearsSinceLastPromotion' column represents the number of full years elapsed since an employee's last promotion within the organization. This metric can help assess career progression and identify potential stagnation in an employee's growth.",
+        "YearsWithCurrManager": "The 'YearsWithCurrManager' column represents the number of years an employee has been working under their current manager. It is a measure of the duration of the relationship between the employee and their direct supervisor or manager.",
+        "YearsAtPreviousCompanies": "The column 'YearsAtPreviousCompanies' represents the total duration in years that an employee has worked at other companies before joining the current organization. This metric helps in understanding the employee's professional experience and job mobility."
+    },
+    "syntactic_columns": [
+        "EmployeeNumber",
+        "Over18"
+    ],
+    "categorical_columns": {
+        "Attrition": [
+            "No",
+            "Yes"
+        ],
+        "BusinessTravel": [
+            "Travel_Rarely",
+            "Travel_Frequently",
+            "Non-Travel"
+        ],
+        "Department": [
+            "Research & Development",
+            "Human Resources",
+            "Sales"
+        ],
+        "Education": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "EducationField": [
+            "Other",
+            "Marketing",
+            "Medical",
+            "Technical Degree",
+            "Life Sciences",
+            "Human Resources"
+        ],
+        "EnvironmentSatisfaction": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "Gender": [
+            "Female",
+            "Male"
+        ],
+        "JobInvolvement": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "JobLevel": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "JobRole": [
+            "Research Director",
+            "Sales Representative",
+            "Manager",
+            "Sales Executive",
+            "Healthcare Representative",
+            "Research Scientist",
+            "Laboratory Technician",
+            "Manufacturing Director",
+            "Human Resources"
+        ],
+        "JobSatisfaction": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "MaritalStatus": [
+            "Single",
+            "Divorced",
+            "Married"
+        ],
+        "Over18": [
+            "Y"
+        ],
+        "OverTime": [
+            "No",
+            "Yes"
+        ],
+        "PerformanceRating": [
+            3,
+            4
+        ],
+        "RelationshipSatisfaction": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "StockOptionLevel": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "WorkLifeBalance": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    "special_values": {
+        "Gender": null,
+        "Education": null,
+        "EmployeeCount": null,
+        "EmployeeNumber": null,
+        "BusinessTravel": null,
+        "JobLevel": null,
+        "EnvironmentSatisfaction": null,
+        "Age": null,
+        "JobInvolvement": null,
+        "JobRole": null,
+        "DistanceFromHome": null,
+        "Attrition": null,
+        "Department": null,
+        "EducationField": null,
+        "HourlyRate": null,
+        "DailyRate": [
+            "None"
+        ],
+        "MonthlyIncome": [
+            "None"
+        ],
+        "JobSatisfaction": null,
+        "MonthlyRate": [
+            "None"
+        ],
+        "Over18": null,
+        "OverTime": null,
+        "PercentSalaryHike": null,
+        "PerformanceRating": null,
+        "MaritalStatus": null,
+        "RelationshipSatisfaction": null,
+        "WorkLifeBalance": null,
+        "NumCompaniesWorked": null,
+        "StandardHours": null,
+        "TrainingTimesLastYear": null,
+        "StockOptionLevel": null,
+        "TotalWorkingYears": null,
+        "YearsAtCompany": null,
+        "YearsAtPreviousCompanies": [
+            "0"
+        ],
+        "YearsInCurrentRole": [
+            "0"
+        ],
+        "YearsSinceLastPromotion": null,
+        "YearsWithCurrManager": [
+            "0"
+        ]
+    },
+    "column_groups": [
+        [
+            "Age",
+            "Gender",
+            "MaritalStatus"
+        ],
+        [
+            "JobRole",
+            "Department",
+            "JobLevel"
+        ],
+        [
+            "MonthlyIncome",
+            "HourlyRate",
+            "DailyRate",
+            "MonthlyRate",
+            "StockOptionLevel",
+            "PercentSalaryHike"
+        ],
+        [
+            "BusinessTravel",
+            "OverTime",
+            "StandardHours"
+        ],
+        [
+            "Education",
+            "EducationField"
+        ],
+        [
+            "JobSatisfaction",
+            "EnvironmentSatisfaction",
+            "RelationshipSatisfaction",
+            "WorkLifeBalance"
+        ],
+        [
+            "PerformanceRating",
+            "JobInvolvement"
+        ],
+        [
+            "YearsAtCompany",
+            "YearsInCurrentRole",
+            "YearsSinceLastPromotion",
+            "YearsWithCurrManager",
+            "YearsAtPreviousCompanies",
+            "TotalWorkingYears"
+        ],
+        [
+            "EmployeeCount",
+            "EmployeeNumber",
+            "Over18",
+            "NumCompaniesWorked",
+            "DistanceFromHome"
+        ]
+    ],
+    "referencing_column_pairs": null
+}

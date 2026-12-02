@@ -1,0 +1,282 @@
+{
+    "detailed_description": {
+        "overview": "The dataset represents agricultural data collected from various farms globally. It contains detailed information about farming operations, environmental conditions, crop yield, and associated costs. The schema comprises attributes such as crop type, inspection dates, and irrigation methods, enabling analysis of farming practices, productivity, and economic factors. This structured dataset facilitates informed decision-making in agricultural management and policy formulation.",
+        "domain_knowledge": "Understanding this dataset requires familiarity with agricultural practices, including crop management, irrigation methods, and environmental conditions. Key metrics like soil pH and moisture levels directly impact crop yields. Economic attributes, such as base cost and transport cost, highlight the financial aspects of farming operations. Certification statuses, pesticide usage, and inspection types provide insights into compliance and sustainability practices within the agricultural domain."
+    },
+    "column_meanings": {
+        "record_id": "The 'record_id' column serves as a unique identifier for each record in the dataset.",
+        "country": "The 'country' column indicates the country where the agricultural data was collected or pertains to. It is used to analyze geographical trends and differences in agricultural practices, yields, or environmental conditions.",
+        "certification_status": "The 'certification_status' column represents the certification level or compliance status of the farms with respect to certain agricultural standards or practices, indicating their adherence to protocols such as Organic farming or GlobalGAP.",
+        "weather_condition": "The 'weather_condition' column represents qualitative categorizations of the prevailing environmental and atmospheric conditions affecting the farms during data collection. These conditions may impact agricultural productivity and are critical for analysis of crop yield and farm management practices.",
+        "water_source": "The 'water_source' column specifies the type of source from which water is obtained for agricultural activities. It provides a categorical classification of water sources, such as rivers, wells, municipal supplies, and rainwater, which are crucial for understanding irrigation methods and resource management.",
+        "primary_water_source": "The 'primary_water_source' column represents the main water source utilized for agricultural purposes within each farm in the dataset. It provides insight into the water resource dependency of farming operations.",
+        "payment_status": "The 'payment_status' column indicates the status of payment transactions related to agricultural operations. It categorizes the payment situations into 'Disputed', 'Settled', or 'Pending', reflecting the current state of financial settlements.",
+        "sensor_status": "The 'sensor_status' column indicates the operational state of sensors associated with the dataset's agricultural measurements, such as being active, inactive, or under maintenance.",
+        "inspection_type": "The 'inspection_type' column represents the category of inspection conducted on a farm, indicating whether it was performed internally by farm personnel or externally by government officials.",
+        "moisture_level": "The 'moisture_level' column represents the percentage of moisture present in the soil at a given farm location. It is a quantitative measurement used to assess soil hydration, which directly impacts plant growth and irrigation needs.",
+        "soil_ph": "The 'soil_ph' column represents the pH measurement of the soil at various farms. Soil pH is a critical factor influencing plant growth, nutrient availability, and microbial activity. It indicates the acidity or alkalinity of the soil, with values typically ranging from 4.0 (acidic) to 9.0 (alkaline).",
+        "farm_size_hectares": "The 'farm_size_hectares' column represents the size of the farms in the dataset measured in hectares. It provides quantitative data about the area of each farm, which is crucial for understanding agricultural practices, resource allocation, and productivity.",
+        "zone_id": "The 'zone_id' column represents unique identifiers for specific zones, likely delineating geographical regions or operational areas relevant to the dataset.",
+        "crop_type": "The 'crop_type' column specifies the type of crop being grown or managed in the farm represented by each record in the dataset. This information is crucial for understanding agricultural diversity, practices, and economic factors related to different crop types.",
+        "farm_id": "The 'farm_id' column uniquely identifies each farm within the dataset, serving as a primary identifier to link and reference specific farm-related data.",
+        "region": "The column 'region' represents the specific geographic sub-area or division within a country where the data about the farm is collected. It is used to identify and analyze farming characteristics and practices on a regional level.",
+        "expected_yield_tons": "The 'expected_yield_tons' column represents the forecasted production yield of crops in tons for a specific farm or agricultural unit, based on predictive models or historical data.",
+        "actual_yield_tons": "The 'actual_yield_tons' column represents the measured quantity of crop yield harvested from a farm, expressed in metric tons.",
+        "inspection_date": "The 'inspection_date' column represents the date on which inspections were conducted on the farms. This information is crucial for tracking the timeline of inspections and correlating inspection findings with other data attributes such as crop yield and environmental conditions.",
+        "harvest_date": "The 'harvest_date' column represents the specific calendar date on which the crops from the respective farm were harvested. This data is crucial for tracking agricultural timelines, determining the yield period, and analyzing crop production cycles.",
+        "standard_irrigation": "The 'standard_irrigation' column indicates the irrigation method utilized for the crops under standard operational conditions. This data helps in understanding the agricultural practices and their impacts on productivity and resource usage.",
+        "irrigation_method": "The 'irrigation_method' column specifies the method used for irrigating crops on the farm, such as Manual, Sprinkler, Flood, or Drip irrigation, reflecting the farming practices and technological approaches.",
+        "base_cost": "The 'base_cost' column represents the initial monetary cost associated with farming operations for each record, excluding any additional taxes, transport costs, or other expenses.",
+        "tax_amount": "The 'tax_amount' column represents the monetary value of tax levied on the agricultural operations or services within the dataset. This amount typically depends on the jurisdiction and the taxable base of the agricultural transaction or operation.",
+        "transport_cost": "The 'transport_cost' column represents the monetary expense incurred for transporting agricultural products from farms to their destinations. This can include costs related to logistics, fuel, labor, and related expenses.",
+        "total_cost": "The 'total_cost' column represents the aggregated monetary expense associated with the farming operations or transactions for a specific record. It includes various cost components such as base cost, tax amount, and transport cost, providing a comprehensive view of the financial implications.",
+        "pesticide_amount_kg": "The 'pesticide_amount_kg' column represents the quantity of pesticide used per farm or crop, measured in kilograms. This data is crucial for analyzing agricultural practices, environmental impact, and compliance with standards.",
+        "fertilizer_amount_kg": "The column 'fertilizer_amount_kg' represents the amount of fertilizer, measured in kilograms, used on a particular farm for agricultural purposes. This data provides insights into the quantity of fertilizers applied, which is a crucial factor influencing crop growth and yield.",
+        "sensor_id": "The 'sensor_id' column uniquely identifies individual sensors deployed in the agricultural setting for monitoring environmental or operational parameters.",
+        "pesticide_used": "The 'pesticide_used' column indicates the specific type of pesticide applied in the farming process. Each value corresponds to a chemical product used for pest control.",
+        "manufacturer": "The 'manufacturer' column denotes the entity responsible for producing or supplying agricultural products used on the farms, such as fertilizers, pesticides, or other materials."
+    },
+    "syntactic_columns": [
+        "record_id",
+        "zone_id",
+        "farm_id",
+        "region",
+        "inspection_date",
+        "harvest_date",
+        "sensor_id"
+    ],
+    "categorical_columns": {
+        "country": [
+            "India",
+            "France",
+            "Brazil",
+            "China",
+            "USA"
+        ],
+        "certification_status": [
+            "Pending",
+            "GlobalGAP",
+            "Organic",
+            "None"
+        ],
+        "weather_condition": [
+            "Flooding",
+            "Drought",
+            "Optimal",
+            "Normal"
+        ],
+        "water_source": [
+            "Rainwater",
+            "Well",
+            "River",
+            "Municipal"
+        ],
+        "primary_water_source": [
+            "Rainwater",
+            "Well",
+            "River",
+            "Municipal"
+        ],
+        "payment_status": [
+            "Pending",
+            "Disputed",
+            "Settled"
+        ],
+        "sensor_status": [
+            "Inactive",
+            "Maintenance",
+            "Active"
+        ],
+        "inspection_type": [
+            "Internal",
+            "Government"
+        ],
+        "crop_type": [
+            "Rice",
+            "Corn",
+            "Soybeans",
+            "Cotton",
+            "Wheat"
+        ],
+        "region": [
+            "USA_Region_2",
+            "India_Region_4",
+            "France_Region_9",
+            "USA_Region_1",
+            "China_Region_4",
+            "India_Region_1",
+            "France_Region_8",
+            "India_Region_5",
+            "Brazil_Region_1",
+            "USA_Region_6",
+            "India_Region_2",
+            "France_Region_0",
+            "France_Region_6",
+            "Brazil_Region_6",
+            "France_Region_5",
+            "China_Region_7",
+            "India_Region_0",
+            "USA_Region_5",
+            "India_Region_6",
+            "India_Region_8",
+            "USA_Region_4",
+            "USA_Region_3",
+            "China_Region_8",
+            "Brazil_Region_4",
+            "France_Region_2",
+            "Brazil_Region_0",
+            "China_Region_9",
+            "Brazil_Region_7",
+            "Brazil_Region_3",
+            "USA_Region_7",
+            "Brazil_Region_8",
+            "Brazil_Region_2",
+            "France_Region_1",
+            "France_Region_3",
+            "France_Region_4",
+            "China_Region_0",
+            "China_Region_6",
+            "Brazil_Region_5",
+            "China_Region_1",
+            "China_Region_3",
+            "USA_Region_0",
+            "France_Region_7",
+            "India_Region_9",
+            "India_Region_7",
+            "Brazil_Region_9",
+            "China_Region_5",
+            "China_Region_2",
+            "USA_Region_8",
+            "India_Region_3",
+            "USA_Region_9"
+        ],
+        "standard_irrigation": [
+            "Manual",
+            "Sprinkler",
+            "Flood",
+            "Drip"
+        ],
+        "irrigation_method": [
+            "Manual",
+            "Sprinkler",
+            "Flood",
+            "Drip"
+        ],
+        "pesticide_used": [
+            "2,4-D",
+            "Glyphosate",
+            "Chlorpyrifos",
+            "Atrazine"
+        ],
+        "manufacturer": [
+            "AgriChem",
+            "EcoPlant",
+            "BioGrow",
+            "ChemCorp"
+        ]
+    },
+    "special_values": {
+        "weather_condition": null,
+        "water_source": null,
+        "inspection_type": null,
+        "record_id": null,
+        "certification_status": null,
+        "crop_type": null,
+        "payment_status": null,
+        "region": null,
+        "primary_water_source": null,
+        "farm_id": null,
+        "zone_id": null,
+        "sensor_status": null,
+        "soil_ph": null,
+        "country": null,
+        "farm_size_hectares": [
+            "None"
+        ],
+        "expected_yield_tons": null,
+        "standard_irrigation": null,
+        "moisture_level": null,
+        "pesticide_amount_kg": [
+            "None"
+        ],
+        "irrigation_method": null,
+        "harvest_date": null,
+        "base_cost": null,
+        "transport_cost": [
+            "None"
+        ],
+        "pesticide_used": null,
+        "fertilizer_amount_kg": null,
+        "sensor_id": [
+            "ERR-0002",
+            "ERR-0003",
+            "ERR-0001"
+        ],
+        "manufacturer": null,
+        "total_cost": null,
+        "tax_amount": [
+            "None"
+        ],
+        "actual_yield_tons": null,
+        "inspection_date": null
+    },
+    "column_groups": [
+        [
+            "country",
+            "region",
+            "zone_id"
+        ],
+        [
+            "water_source",
+            "primary_water_source"
+        ],
+        [
+            "inspection_type",
+            "inspection_date",
+            "harvest_date"
+        ],
+        [
+            "moisture_level",
+            "soil_ph"
+        ],
+        [
+            "farm_id",
+            "farm_size_hectares",
+            "crop_type"
+        ],
+        [
+            "expected_yield_tons",
+            "actual_yield_tons"
+        ],
+        [
+            "standard_irrigation",
+            "irrigation_method"
+        ],
+        [
+            "base_cost",
+            "tax_amount",
+            "transport_cost",
+            "total_cost"
+        ],
+        [
+            "pesticide_amount_kg",
+            "fertilizer_amount_kg",
+            "pesticide_used"
+        ]
+    ],
+    "referencing_column_pairs": {
+        "column_pairs": [
+            {
+                "identifier_column": "water_source",
+                "reference_column": "primary_water_source",
+                "details": "Represents a direct relationship between primary and secondary water sources."
+            },
+            {
+                "identifier_column": "primary_water_source",
+                "reference_column": "water_source",
+                "details": "Represents a direct relationship between secondary and primary water sources."
+            }
+        ],
+        "explanation": "Analyzed all candidate pairs using the criteria for valid self-referencing relationships. Determined that 'water_source' and 'primary_water_source' form bidirectional referencing relationships due to their naming and match ratio, indicating hierarchical water source structures."
+    }
+}
